@@ -1,0 +1,2 @@
+File giữ nguyên bản gốc. App không chép file này vào game.
+Vivecraft: LGPL-3.0, https://github.com/Vivecraft/VivecraftMod
