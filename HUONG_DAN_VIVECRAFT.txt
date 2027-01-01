@@ -1,0 +1,12 @@
+VIVECRAFT - để thấy bạn bè chơi VR cử động tay
+
+1. Chọn đúng MỘT file theo bản game của bạn:
+   - Minecraft 1.20.1 Forge:  vivecraft-1.20.1-1.3.19-forge.jar
+   - Minecraft 1.21.1 Fabric: vivecraft-1.21.1-1.3.19-fabric.jar (cần thêm Fabric API)
+2. Tắt game, chép file đó vào thư mục "mods".
+3. Mở game chơi như thường bằng chuột phím. Không có kính thì để VR tắt.
+
+Người mở phòng cũng phải cài thì mọi người mới thấy tay cử động.
+
+Vivecraft là mod của nhóm Vivecraft, giấy phép LGPL-3.0. File ở đây giữ nguyên bản gốc.
+Trang mod và mã nguồn: https://github.com/Vivecraft/VivecraftMod
